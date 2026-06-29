@@ -2,6 +2,10 @@
 
 ## Setup
 
+fork = the copy we made of the orgininal file
+branch = the copy (alternate version) of your own fork
+new file = to your fork, you can have multiple files
+
 1. Fork this repository on GitHub.
 2. Open VSCode, open a terminal, and clone **your fork**:
 git clone <your-fork-url>
@@ -95,7 +99,7 @@ Submit a link to your fork of this repository on Google Classroom.
 
 This part is optional, but recommended if you finish early.
 
-1. Make sure you are on the `main` branch: \
+1. Make sure you are in the `main` branch: \
 git status \
 If not: \
 git checkout main
